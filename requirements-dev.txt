@@ -1,0 +1,7 @@
+pytest>=8.0
+ruff>=0.5
+# As you implement each project, add its libraries here so CI can import them, e.g.:
+# pypdf        (pdf_merger)
+# qrcode[pil]  (qr_generator)
+# requests     (news_app)
+# responses    (news_app tests)

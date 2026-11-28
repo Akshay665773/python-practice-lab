@@ -1,0 +1,11 @@
+# Extension -> destination folder. Add your own.
+[extensions]
+pdf = "documents"
+docx = "documents"
+csv = "data"
+xlsx = "data"
+png = "images"
+jpg = "images"
+
+[defaults]
+unknown = "other"
